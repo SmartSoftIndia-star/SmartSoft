@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://smartsoftindia-star.github.io/SmartSoft/sitemap.xml
